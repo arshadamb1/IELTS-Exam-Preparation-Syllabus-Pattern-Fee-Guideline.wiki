@@ -19,8 +19,11 @@ The General Training test is intended for those planning to migrate to an Englis
 
 The IELTS for Visas and Immigration is a specific type of IELTS test that the UK Visas and Immigration (UKVI) recognizes as evidence of English proficiency for individuals who intend to reside, work, or pursue education in the United Kingdom.
 
-IELTS examination pattern and Syllabus
+**## IELTS examination pattern and Syllabus**
+
 The IELTS exam has two formats: IELTS Academic and IELTS General Training. The IELTS syllabus and exam pattern for both formats are similar, but they differ in the content and purpose of the Reading and Writing sections. The IELTS exam consists of four sections: Listening, Reading, Writing, and Speaking. The total duration of the IELTS exam is 2 hours and 45 minutes. Here is a brief overview of the IELTS syllabus and exam pattern.
+
+****[Start Your IELTS Practice Test Now](https://iubians.com/2023/09/ielts-exam-preparation-guideline.html)****
 
 ## **Listening 15%**
 This section has four parts, each with 10 questions. 40 Questions in 30 minutes 1 mark per question. The first part is a conversation between two people in a social context. The second part is a monologue or speech on a general topic. The third part is a conversation among up to four people in an academic or training context. The fourth part is a lecture or talk on an academic topic. You will hear each part only once and answer the questions as you listen. The questions are in the form of multiple-choice.
