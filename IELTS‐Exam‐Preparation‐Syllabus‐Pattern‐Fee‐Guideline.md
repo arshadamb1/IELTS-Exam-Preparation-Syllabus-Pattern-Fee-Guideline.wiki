@@ -3,7 +3,9 @@ Whether you’re planning to study abroad, immigrate to an English-speaking coun
 
 ****[Types of IELTS Exam](https://iubians.com/2023/09/ielts-exam-preparation-guideline.html)****
 
-There are two main types of IELTS exams. IELTS Academic and IELTS General Training
+There are two main types of IELTS exams. 
+
+IELTS Academic and IELTS General Training
 
 ## **1. IELTS Academic**
 
