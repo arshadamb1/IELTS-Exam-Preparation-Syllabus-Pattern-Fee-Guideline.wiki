@@ -7,6 +7,8 @@ There are two main types of IELTS exams.
 
 IELTS Academic and IELTS General Training
 
+****[Start Your IELTS Practice Test Now](https://iubians.com/2023/09/ielts-exam-preparation-guideline.html)****
+
 ## **1. IELTS Academic**
 
 This version is designed for individuals seeking admission to higher education institutions, such as universities, or professional registration in an English-speaking environment.
@@ -19,7 +21,7 @@ The General Training test is intended for those planning to migrate to an Englis
 
 The IELTS for Visas and Immigration is a specific type of IELTS test that the UK Visas and Immigration (UKVI) recognizes as evidence of English proficiency for individuals who intend to reside, work, or pursue education in the United Kingdom.
 
-**## IELTS examination pattern and Syllabus**
+## **IELTS examination pattern and Syllabus**
 
 The IELTS exam has two formats: IELTS Academic and IELTS General Training. The IELTS syllabus and exam pattern for both formats are similar, but they differ in the content and purpose of the Reading and Writing sections. The IELTS exam consists of four sections: Listening, Reading, Writing, and Speaking. The total duration of the IELTS exam is 2 hours and 45 minutes. Here is a brief overview of the IELTS syllabus and exam pattern.
 
