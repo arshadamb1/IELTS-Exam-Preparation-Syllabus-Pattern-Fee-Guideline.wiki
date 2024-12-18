@@ -37,4 +37,4 @@ This section has two tasks. IELTS Writing Task 1 and IELTS Writing Task 2. In th
 
 This section is a face-to-face interview with an examiner. It has three parts. In the first part, you have to introduce yourself and answer some general questions about yourself and familiar topics such as your home, family, work, studies, hobbies, etc. This part lasts for 4 to 5 minutes. In the second part, you have to talk about a topic that the examiner gives you on a card. You have one minute to prepare your talk and then you have to speak for up to two minutes. The examiner may ask you one or two questions on the same topic. This part lasts for 3 to 4 minutes. In the third part, you have to discuss some more abstract issues and ideas related to the topic in part two. The examiner will ask you some questions and you have to give your opinions and justify them with examples and reasons.
 
-**Read More about IELTS Exam Preparation Syllabus , Pattern , Fee Guideline Visit >>> [bit.ly/3DxenYX](bit.ly/3DxenYX)**
+                                                          **# [Start IELTS practice test Now](https://iubians.com/2023/09/ielts-exam-preparation-guideline.html)**
